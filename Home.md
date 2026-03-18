@@ -36,6 +36,7 @@ The complete solution for validating, organizing, and optimizing advertising cre
 ### AI Platform Integration
 - [[Gemini Instructions]] — Google AI Studio, Gemini CLI, function calling
 - [[Cowork Instructions]] — Cloudinary Cowork for non-technical teams
+- [[Test Results]] — Live Cloudinary transform tests with proof URLs
 
 ### Platform Specifications
 - [[Social Platform Specs]] — Facebook, Instagram, TikTok, YouTube, LinkedIn, X, etc.
