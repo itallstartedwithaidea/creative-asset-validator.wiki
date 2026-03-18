@@ -33,6 +33,10 @@ The complete solution for validating, organizing, and optimizing advertising cre
 - [[Facebook Meta Creative with Cloudinary MCP]]
 - [[Programmatic Display with Cloudinary MCP]]
 
+### AI Platform Integration
+- [[Gemini Instructions]] — Google AI Studio, Gemini CLI, function calling
+- [[Cowork Instructions]] — Cloudinary Cowork for non-technical teams
+
 ### Platform Specifications
 - [[Social Platform Specs]] — Facebook, Instagram, TikTok, YouTube, LinkedIn, X, etc.
 - [[Display Advertising Specs]] — GDN, TTD, DV360, IAB Standard
