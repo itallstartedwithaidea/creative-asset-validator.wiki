@@ -8,10 +8,26 @@
 
 ## Quick Start
 
-1. **Navigate** to the deployed application URL
-2. **Sign in** with your Google account
-3. **Upload** your first creative asset (drag & drop or click to browse)
-4. **View validation results** — the system immediately checks your asset against 50+ platform specs
+The tool on [googleadsagent.ai](https://googleadsagent.ai/tools/creative-validator/app) has a guided 4-step workflow:
+
+### Step 1: Upload Your Creative (Free)
+Drag & drop any image or click to browse. Supports JPG, PNG, WebP, GIF up to 20MB. The tool shows dimensions, aspect ratio, and file size instantly.
+
+### Step 2: Validate Against 50+ Platforms (Free)
+Click "Validate" to check your asset against every major advertising platform. Results are grouped into Compatible (green), Off-Size/Fixable (amber), and Incompatible (red). All validation runs client-side — nothing leaves your browser.
+
+### Step 3: AI Resize — Fix Off-Size Channels (Credits)
+Generate correctly-sized derivatives using Cloudinary's AI Generative Fill. First 5 resizes are free. After that, 1 credit per resize. Batch packages (GDN Essential, Meta Complete, etc.) cost 3 credits each.
+
+### Step 4: Animate — Turn Image Into Video (Credits)
+Transform your still image into a 4-10 second video ad using Google Veo 3.1. Perfect for Stories, Reels, TikTok, and YouTube Shorts. Choose duration, style, and add an optional motion prompt. Costs 5 credits per generation.
+
+## Credits & Sign In
+
+- Sign in with Google (one-time, works across all googleadsagent.ai tools)
+- You get 25 free credits to start
+- Validation is always free
+- Credits can be purchased or earned through Buddy
 
 ## Setting Up API Keys
 
