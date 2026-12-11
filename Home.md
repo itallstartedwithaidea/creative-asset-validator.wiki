@@ -15,18 +15,18 @@ The complete solution for validating, organizing, and optimizing advertising cre
 ### Core Features
 - [[Asset Validation]] — Multi-platform spec checking
 - [[AI Fix All]] — One-click batch resize with AI generative fill
-- [[Animate]] — Image-to-video conversion with Veo 3.1
-- [[Brand Kit Generator]] — Logo to 100+ format variations
-- [[AI Studio]] — Text-to-image, outpainting, background removal
-- [[Video Analysis]] — Multi-model creative intelligence
-- [[CRM]] — Client and project management
-- [[Integrations]] — Google Drive, Sheets, Gmail, Dropbox, Slack
+- [[Animate]] — Image-to-video conversion with Gemini Omni
+- **Brand Kit Generator** — Logo to 100+ format variations
+- **AI Studio** — Text-to-image, outpainting, background removal
+- **Video Analysis** — Multi-model creative intelligence
+- **CRM** — Client and project management
+- **Integrations** — Google Drive, Sheets, Gmail, Dropbox, Slack
 
 ### Cloudinary Integration
 - [[Cloudinary Overview]] — How Cloudinary powers the platform
 - [[Cloudinary MCP Setup]] — Using Cloudinary MCP for ad creative
 - [[Transformation Reference]] — URL transforms, gen fill, video
-- [[BYOK Configuration]] — Bring Your Own Cloudinary Key
+- [[BYOK Configuration|Cloudinary Overview]] — Bring Your Own Cloudinary Key
 
 ### MCP Tutorials (Advertising Use Cases)
 - [[Google Ads Creative with Cloudinary MCP]]
@@ -39,15 +39,15 @@ The complete solution for validating, organizing, and optimizing advertising cre
 - [[Test Results]] — Live Cloudinary transform tests with proof URLs
 
 ### Platform Specifications
-- [[Social Platform Specs]] — Facebook, Instagram, TikTok, YouTube, LinkedIn, X, etc.
-- [[Display Advertising Specs]] — GDN, TTD, DV360, IAB Standard
-- [[Video Platform Specs]] — YouTube, TikTok, Meta Video, LinkedIn Video
-- [[CTV Specs]] — Connected TV sizes and requirements
+- [[Social Platform Specs|Asset Validation]] — Facebook, Instagram, TikTok, YouTube, LinkedIn, X, etc.
+- [[Display Advertising Specs|Asset Validation]] — GDN, TTD, DV360, IAB Standard
+- [[Video Platform Specs|Asset Validation]] — YouTube, TikTok, Meta Video, LinkedIn Video
+- [[CTV Specs|Asset Validation]] — Connected TV sizes and requirements
 
 ### Reference
 - [[Security]] — Encryption, auth, access control
-- [[Deployment]] — Netlify, Vercel, Cloudflare Pages
-- [[API Reference]] — PHP REST API endpoints
+- [Deployment](https://github.com/itallstartedwithaidea/creative-asset-validator/blob/main/_docs/DEPLOYMENT.md) — Netlify, Vercel, Cloudflare Pages
+- [API Reference](https://github.com/itallstartedwithaidea/creative-asset-validator/blob/main/api/index.php) — PHP REST API endpoints
 
 ---
 

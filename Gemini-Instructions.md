@@ -6,7 +6,7 @@ The Ad Creative MCP server works with [Gemini CLI](https://github.com/google-gem
 
 ### Setup
 
-1. Install Gemini CLI: `npm install -g @anthropic-ai/gemini-cli` or use Google's official CLI
+1. Install Gemini CLI: `npm install -g @google/gemini-cli`
 2. Add the MCP server to your Gemini CLI config (`~/.gemini/settings.json`):
 
 ```json

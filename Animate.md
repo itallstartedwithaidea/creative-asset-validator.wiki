@@ -2,12 +2,12 @@
 
 ## Overview
 
-The Animate feature converts still images into short video ads using Google's Veo 3.1 video generation model. Upload a static image and generate 4-10 second motion creative with AI-generated movement.
+The Animate feature converts still images into short video ads using Google's Gemini Omni video model. Upload a static image and generate 3-15 second motion creative with AI-generated movement.
 
 ## How It Works
 
 ```
-Still Image → Animate Panel → Configure → Veo 3.1 API → MP4 Video
+Still Image → Animate Panel → Configure → Gemini Omni API → MP4 Video
                                   │
                           ┌───────┼───────┐
                           │       │       │
@@ -19,8 +19,7 @@ Still Image → Animate Panel → Configure → Veo 3.1 API → MP4 Video
 
 | Component | Details |
 |-----------|---------|
-| **Model** | Google Veo 3.1 (`veo-3.1-generate-preview`) |
-| **Fallback** | Veo 3.1 Fast (`veo-3.1-fast-generate-preview`) |
+| **Model** | Gemini Omni Flash (`gemini-omni-1.2-flash`) |
 | **API** | Google Generative Language API |
 | **Input** | Base64 image + text prompt |
 | **Output** | MP4 video (720p, 16:9) |
@@ -55,7 +54,7 @@ From your asset library, click the **"Animate"** button on any image asset.
 Click "Generate" — the system:
 1. Converts image to base64
 2. Constructs a prompt combining style, duration, and your description
-3. Calls Veo 3.1 API
+3. Calls Gemini Omni API
 4. Polls for completion (generation takes 30-120 seconds)
 5. Returns MP4 blob URL
 
@@ -69,7 +68,7 @@ Click "Generate" — the system:
 ## Prompt Tips
 
 - **Be specific about motion**: "Slow dolly forward" is better than "make it move"
-- **Mention the subject**: "The woman turns her head slightly and smiles" gives Veo context
+- **Mention the subject**: "The woman turns her head slightly and smiles" gives the model context
 - **Include atmosphere**: "Golden hour lighting with dust particles in the air" adds cinematic quality
 - **Preserve composition**: The system automatically adds "Preserve the original composition" when applicable
 
@@ -107,5 +106,4 @@ Click "Generate" — the system:
 ## Related Pages
 
 - [[AI Fix All]]
-- [[AI Studio]]
 - [[Asset Validation]]

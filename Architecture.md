@@ -11,8 +11,8 @@
 | **Cloud Backend** | Supabase (PostgreSQL, Edge Functions, Auth, Realtime) |
 | **Media Processing** | Cloudinary (upload, transform, CDN, AI) |
 | **AI Providers** | Google Gemini, OpenAI GPT, Anthropic Claude |
-| **Image Gen** | Google Imagen (Nano Banana), DALL-E 3 |
-| **Video Gen** | Google Veo 3.1 |
+| **Image Gen** | Google Nano Banana |
+| **Video Gen** | Google Gemini Omni |
 | **Local Storage** | IndexedDB, localStorage |
 
 ## Application Structure

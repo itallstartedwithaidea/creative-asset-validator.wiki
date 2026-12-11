@@ -20,7 +20,7 @@ Click "Validate" to check your asset against every major advertising platform. R
 Generate correctly-sized derivatives using Cloudinary's AI Generative Fill. First 5 resizes are free. After that, 1 credit per resize. Batch packages (GDN Essential, Meta Complete, etc.) cost 3 credits each.
 
 ### Step 4: Animate — Turn Image Into Video (Credits)
-Transform your still image into a 4-10 second video ad using Google Veo 3.1. Perfect for Stories, Reels, TikTok, and YouTube Shorts. Choose duration, style, and add an optional motion prompt. Costs 5 credits per generation.
+Transform your still image into a 3-15 second video ad using Google Gemini Omni. Perfect for Stories, Reels, TikTok, and YouTube Shorts. Choose duration, style, and add an optional motion prompt. Costs 5 credits per generation.
 
 ## Credits & Sign In
 
@@ -44,8 +44,8 @@ For AI-powered features (creative analysis, image generation, animation):
 
 | Provider | Features Enabled | Where to Get Key |
 |----------|-----------------|------------------|
-| Google AI Studio | Gemini analysis, Imagen generation, Veo animation | [aistudio.google.com](https://aistudio.google.com) |
-| OpenAI | GPT-5.2 creative analysis, DALL-E generation | [platform.openai.com](https://platform.openai.com) |
+| Google AI Studio | Gemini analysis, image generation, video generation | [aistudio.google.com](https://aistudio.google.com) |
+| OpenAI | GPT-5.2 creative analysis | [platform.openai.com](https://platform.openai.com) |
 | Anthropic | Claude strategy analysis | [console.anthropic.com](https://console.anthropic.com) |
 
 ## First Upload Walkthrough

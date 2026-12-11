@@ -96,5 +96,3 @@ See [[AI Fix All]] for details on the batch resize workflow.
 ## Related Pages
 
 - [[AI Fix All]]
-- [[Social Platform Specs]]
-- [[Display Advertising Specs]]

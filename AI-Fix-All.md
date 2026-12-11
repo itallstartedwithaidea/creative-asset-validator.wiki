@@ -31,7 +31,7 @@ Asset Upload → Validation → Off-Size Detection → AI Fix All Panel
 For common aspect ratios that Gemini supports natively:
 - 1:1, 2:3, 3:2, 3:4, 4:3, 4:5, 5:4, 9:16, 16:9, 21:9
 
-The system uses Google Gemini's image generation (Nano Banana / Imagen) to outpaint — extending the image content beyond its original boundaries with AI-generated content that matches the scene.
+The system uses Google Gemini's image generation (Nano Banana) to outpaint — extending the image content beyond its original boundaries with AI-generated content that matches the scene.
 
 ### Cloudinary Generative Fill (Non-Standard Ratios)
 

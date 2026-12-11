@@ -134,4 +134,3 @@ Users provide their own Cloudinary credentials:
 
 - [[Cloudinary MCP Setup]] — Using the official Cloudinary MCP servers
 - [[Transformation Reference]] — Complete parameter reference
-- [[BYOK Configuration]] — Setting up your own Cloudinary account
