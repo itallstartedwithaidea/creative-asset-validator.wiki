@@ -140,12 +140,14 @@ curl -X POST https://www.googleadsagent.ai/api/creative-tools \
 ### Gemini API Example (Python)
 
 ```python
-import google.generativeai as genai
+from google import genai
+from google.genai import types
 
-genai.configure(api_key="YOUR_GEMINI_KEY")
-model = genai.GenerativeModel("gemini-2.0-flash", tools=tools)
-
-chat = model.start_chat()
+client = genai.Client(api_key="YOUR_GEMINI_KEY")
+chat = client.chats.create(
+    model="gemini-3.8-flash",
+    config=types.GenerateContentConfig(tools=tools),
+)
 response = chat.send_message(
     "I have a 640x600 image. What Google Ads display sizes can I use it for?"
 )

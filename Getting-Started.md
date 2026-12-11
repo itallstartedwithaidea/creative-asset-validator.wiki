@@ -45,7 +45,7 @@ For AI-powered features (creative analysis, image generation, animation):
 | Provider | Features Enabled | Where to Get Key |
 |----------|-----------------|------------------|
 | Google AI Studio | Gemini analysis, image generation, video generation | [aistudio.google.com](https://aistudio.google.com) |
-| OpenAI | GPT-5.2 creative analysis | [platform.openai.com](https://platform.openai.com) |
+| OpenAI | GPT-6.2 Sol creative analysis | [platform.openai.com](https://platform.openai.com) |
 | Anthropic | Claude strategy analysis | [console.anthropic.com](https://console.anthropic.com) |
 
 ## First Upload Walkthrough
