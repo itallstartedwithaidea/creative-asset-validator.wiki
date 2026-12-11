@@ -1,15 +1,15 @@
-# Cloudinary Cowork Integration
+# Using Claude Cowork with Cloudinary
 
 ## What is Cowork?
 
-[Cowork](https://cloudinary.com/blog/cloudinary-mcp-server) is Cloudinary's AI-powered workspace that lets non-technical users leverage Cloudinary's capabilities through natural language. For creative teams who need to resize, validate, and manage ad assets without writing code, Cowork provides an accessible interface.
+Cowork is part of Anthropic's Claude app. You describe a task in plain language and Claude carries it out with the tools you connect. With [Cloudinary's MCP servers](https://cloudinary.com/documentation/cloudinary_llm_mcp) connected, a creative team can resize, check and organize ad assets without writing code.
 
 ## Setting Up for Advertising Creative Workflows
 
 ### Step 1: Connect Your Cloudinary Account
 
-1. Log into Cowork at [cowork.cloudinary.com](https://cowork.cloudinary.com) (or your organization's Cowork instance)
-2. Connect your Cloudinary product environment
+1. Open Cowork in the Claude desktop app
+2. Add Cloudinary as a connector, using [Cloudinary's MCP instructions](https://cloudinary.com/documentation/cloudinary_llm_mcp), and sign in to your Cloudinary account
 3. Ensure the following add-ons are enabled in your Cloudinary Console:
    - **AI Generative Fill** (required for ad resizing)
    - **Auto-Tagging** (recommended for organization)
